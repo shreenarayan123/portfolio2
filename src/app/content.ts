@@ -9,13 +9,22 @@ import StreamVid from '../assets/StreamVid.png'
 import Facebook from '../assets/Facebook.png'
 import Ecommerce from '../assets/Ecommerce.png'
 import Youanimate from '../assets/Youanimate.png'
+import Callertone from '../assets/Callertone.png'
 
 export const buildsSoFar = [
+    {
+        name: "Callertone",
+        description: "Sales call intelligence that transcribes recordings, evaluates rep tone, and turns conversations into clear follow-up actions.",
+        stack: "PyTorch Â· FastAPI Â· TypeScript Â· PostgreSQL Â· ElevenLabs Scribe",
+        url: "https://www.loom.com/share/165121e29ae5498abd702360cc72ff93",
+        linkLabel: "Demo",
+    },
     {
         name: "YouAnimate",
         description: "A solo-built SaaS that turns a script into a narrated, captioned cardboard-animation video",
         stack: "TypeScript · Next.js · Express · PostgreSQL · Prisma · OpenAI · Gemini · FFmpeg · Sentry · Dodo Payments · GCP",
-        url: "https://www.youanimate.xyz/",
+        url: "https://www.loom.com/share/ceba695dffd14ba2ae79e653cab85e19",
+        linkLabel: "Demo",
     },
     {
         name: "Vend-AI",
@@ -183,12 +192,23 @@ export const buildsSoFar = [
 
 export const projects = [
     {
+        id: -1,
+        image: Callertone,
+        title: "Callertone",
+        description: "Sales call intelligence that transcribes recordings, evaluates rep tone, and turns conversations into clear follow-up actions.",
+        tags: ["PyTorch", "FastAPI", "TypeScript", "PostgreSQL", "ElevenLabs Scribe"],
+        link: "https://www.loom.com/share/165121e29ae5498abd702360cc72ff93",
+        linkLabel: "Demo",
+        code: "https://github.com/shreenarayan123/scaleworks-ai",
+    },
+    {
         id: 0,
         image: Youanimate,
         title: "YouAnimate",
         description: "Paste a script and get a finished cardboard-animation explainer video.",
         tags: ["TypeScript", "Next.js", "Express", "PostgreSQL", "Prisma", "OpenAI", "Gemini", "FFmpeg", "Sentry", "Dodo Payments", "GCP"],
-        link: "https://www.youanimate.xyz/",
+        link: "https://www.loom.com/share/ceba695dffd14ba2ae79e653cab85e19",
+        linkLabel: "Demo",
     },
     {
         id: 1,

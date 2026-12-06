@@ -84,7 +84,7 @@ export default function Projects() {
                       target="_blank"
                       className="inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-1.5 text-xs font-semibold text-zinc-950 transition-transform duration-300 hover:-translate-y-0.5"
                     >
-                      <Globe size={13} /> Live
+                      <Globe size={13} /> {("linkLabel" in project && project.linkLabel) || "Live"}
                     </Link>
                   )}
                   {project.code && (
